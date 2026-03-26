@@ -262,7 +262,7 @@ def search_wikidata(names, extras=None, describe=True):
     for idx, name in enumerate(names):
         try:
             entity_id = find_wikidata_id(name)
-            logger.info(f"Name: {name}, entity_id: {id}")
+            logger.info(f"Name: {name}, entity_id: {entity_id}")
         except Exception as e:
             logger.warning(f"Error finding entity ID for '{name}': {e}")
             continue
